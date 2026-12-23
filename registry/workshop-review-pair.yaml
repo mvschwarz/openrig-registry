@@ -7,22 +7,23 @@ summary: Optional five-seat Workshop variant with two independent reviewers,
 source:
   repository: https://github.com/mvschwarz/openrig-world
   folder: rigs/workshop-review-pair
-  resolvedCommit: ec063e3d11249a7e7b74d210f93d08d8c490b600
-  requestedRef: ec063e3d11249a7e7b74d210f93d08d8c490b600
-  canonicalUrl: https://github.com/mvschwarz/openrig-world/tree/ec063e3d11249a7e7b74d210f93d08d8c490b600/rigs/workshop-review-pair
+  resolvedCommit: e834346c328db9ed5418ae12250aadbce659b526
+  requestedRef: e834346c328db9ed5418ae12250aadbce659b526
+  canonicalUrl: https://github.com/mvschwarz/openrig-world/tree/e834346c328db9ed5418ae12250aadbce659b526/rigs/workshop-review-pair
 configurations:
   - id: dev.build=claude-code,dev.qa=claude-code,orch.lead=codex,review.r1=claude-code,review.r2=codex
     alias: recommended
     recommended: true
     packageDigest:
       algorithm: sha256
-      value: 60e9e59ba5292b692d4b8a96f69f3ff7d0d0f3f66cf1207392e445cc39408bbd
+      value: 374200b3c35677fd0c10172759c472904664667df842f087bfce7b119e12db19
       coverage: openrig.package-digest/v1
     assembler:
       openrigVersion: 0.6.7
     behaviour: views/workshop-review-pair/dev.build-claude-code_dev.qa-claude-code_orch.lead-codex_review.r1-claude-code_review.r2-codex.0.6.7.json
 review:
   date: 2026-10-08
-  note: Reviewed for listing. Bundle generation and inspection are not native
-    runtime proof or a security audit.
+  note: Reviewed for listing on 2026-10-08, before its Claude Code and Codex
+    seats moved to the installed OpenRig plugin. Bundle generation and
+    inspection are not native runtime proof or a security audit.
 status: listed

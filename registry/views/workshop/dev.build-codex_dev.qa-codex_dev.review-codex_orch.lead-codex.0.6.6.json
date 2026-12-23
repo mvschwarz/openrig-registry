@@ -5,14 +5,14 @@
     "source": {
       "repository": "https://github.com/mvschwarz/openrig-world",
       "folder": "rigs/workshop",
-      "requestedRef": "f4579db3ab7e2788bb0fcf0b15f6ba0c6ce4f497",
-      "resolvedCommit": "f4579db3ab7e2788bb0fcf0b15f6ba0c6ce4f497",
-      "canonicalUrl": "https://github.com/mvschwarz/openrig-world/tree/f4579db3ab7e2788bb0fcf0b15f6ba0c6ce4f497/rigs/workshop"
+      "requestedRef": "e834346c328db9ed5418ae12250aadbce659b526",
+      "resolvedCommit": "e834346c328db9ed5418ae12250aadbce659b526",
+      "canonicalUrl": "https://github.com/mvschwarz/openrig-world/tree/e834346c328db9ed5418ae12250aadbce659b526/rigs/workshop"
     },
     "configurationId": "dev.build=codex,dev.qa=codex,dev.review=codex,orch.lead=codex",
     "packageDigest": {
       "algorithm": "sha256",
-      "value": "d77caf91be1613b7cb7e395832d5c6baff806d1a84eade330a1e9a2b6794722e",
+      "value": "1554bb7af6493dc9b24207258d14d0049f30e741c5d4ae7807510976db8dcd3b",
       "coverage": "openrig.package-digest/v1"
     },
     "assembler": {
@@ -22,19 +22,19 @@
       "openrigVersion": "0.6.6"
     },
     "compatibility": {
-      "minDaemonVersion": "0.6.6",
-      "minCliVersion": "0.6.6"
+      "minDaemonVersion": "0.8.2",
+      "minCliVersion": "0.8.2"
     },
     "statedProvenance": {
       "source": {
         "repository": "https://github.com/mvschwarz/openrig-world",
         "folder": "rigs/workshop",
-        "requestedRef": "f4579db3ab7e2788bb0fcf0b15f6ba0c6ce4f497",
-        "resolvedCommit": "f4579db3ab7e2788bb0fcf0b15f6ba0c6ce4f497",
-        "canonicalUrl": "https://github.com/mvschwarz/openrig-world/tree/f4579db3ab7e2788bb0fcf0b15f6ba0c6ce4f497/rigs/workshop"
+        "requestedRef": "e834346c328db9ed5418ae12250aadbce659b526",
+        "resolvedCommit": "e834346c328db9ed5418ae12250aadbce659b526",
+        "canonicalUrl": "https://github.com/mvschwarz/openrig-world/tree/e834346c328db9ed5418ae12250aadbce659b526/rigs/workshop"
       },
-      "created_at": "2026-11-09T22:59:10.247Z",
-      "source_host": "54e0c5d43059",
+      "created_at": "2026-12-23T21:42:12.169Z",
+      "source_host": "workshop-regen",
       "daemon_version": "0.6.6",
       "cli_version": "0.6.6"
     },
@@ -989,7 +989,7 @@
     {
       "kind": "version",
       "name": "OpenRig daemon",
-      "versionConstraint": ">=0.6.6",
+      "versionConstraint": ">=0.8.2",
       "status": "not_checked",
       "sourceRefs": [
         {
@@ -1001,7 +1001,7 @@
     {
       "kind": "version",
       "name": "OpenRig CLI",
-      "versionConstraint": ">=0.6.6",
+      "versionConstraint": ">=0.8.2",
       "status": "not_checked",
       "sourceRefs": [
         {
