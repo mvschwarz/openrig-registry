@@ -5,14 +5,14 @@
     "source": {
       "repository": "https://github.com/mvschwarz/openrig-world",
       "folder": "rigs/workshop-review-pair",
-      "requestedRef": "ec063e3d11249a7e7b74d210f93d08d8c490b600",
-      "resolvedCommit": "ec063e3d11249a7e7b74d210f93d08d8c490b600",
-      "canonicalUrl": "https://github.com/mvschwarz/openrig-world/tree/ec063e3d11249a7e7b74d210f93d08d8c490b600/rigs/workshop-review-pair"
+      "requestedRef": "e834346c328db9ed5418ae12250aadbce659b526",
+      "resolvedCommit": "e834346c328db9ed5418ae12250aadbce659b526",
+      "canonicalUrl": "https://github.com/mvschwarz/openrig-world/tree/e834346c328db9ed5418ae12250aadbce659b526/rigs/workshop-review-pair"
     },
     "configurationId": "dev.build=claude-code,dev.qa=claude-code,orch.lead=codex,review.r1=claude-code,review.r2=codex",
     "packageDigest": {
       "algorithm": "sha256",
-      "value": "60e9e59ba5292b692d4b8a96f69f3ff7d0d0f3f66cf1207392e445cc39408bbd",
+      "value": "374200b3c35677fd0c10172759c472904664667df842f087bfce7b119e12db19",
       "coverage": "openrig.package-digest/v1"
     },
     "assembler": {
@@ -22,19 +22,21 @@
       "openrigVersion": "0.6.7"
     },
     "compatibility": {
-      "minDaemonVersion": "0.6.6",
-      "minCliVersion": "0.6.6"
+      "minDaemonVersion": "0.8.2",
+      "minCliVersion": "0.8.2"
     },
     "statedProvenance": {
       "source": {
         "repository": "https://github.com/mvschwarz/openrig-world",
         "folder": "rigs/workshop-review-pair",
-        "requestedRef": "ec063e3d11249a7e7b74d210f93d08d8c490b600",
-        "resolvedCommit": "ec063e3d11249a7e7b74d210f93d08d8c490b600",
-        "canonicalUrl": "https://github.com/mvschwarz/openrig-world/tree/ec063e3d11249a7e7b74d210f93d08d8c490b600/rigs/workshop-review-pair"
+        "requestedRef": "e834346c328db9ed5418ae12250aadbce659b526",
+        "resolvedCommit": "e834346c328db9ed5418ae12250aadbce659b526",
+        "canonicalUrl": "https://github.com/mvschwarz/openrig-world/tree/e834346c328db9ed5418ae12250aadbce659b526/rigs/workshop-review-pair"
       },
-      "created_at": "2026-10-08T13:12:48.691Z",
-      "daemon_version": "0.6.7"
+      "created_at": "2026-12-23T21:42:33.334Z",
+      "source_host": "workshop-regen",
+      "daemon_version": "0.6.7",
+      "cli_version": "0.6.7"
     },
     "integrity": {
       "digestValid": true,
@@ -187,216 +189,12 @@
     {
       "seat": "orch.lead",
       "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/agent-operated-software",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.agent-operated-software"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/agent-operated-workflows",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.agent-operated-workflows"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/applying-a-permission-policy",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.applying-a-permission-policy"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/claude-compaction-restore",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.claude-compaction-restore"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/delegating-work",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.delegating-work"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/forming-an-openrig-mental-model",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.forming-an-openrig-mental-model"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/loading-addressable-markdown",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.loading-addressable-markdown"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/messaging-the-human",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.messaging-the-human"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/mission-slice-sop",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.mission-slice-sop"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/openrig-operating-model",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.openrig-operating-model"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/openrig-user",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.openrig-user"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/orienting-to-an-inherited-seat",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.orienting-to-an-inherited-seat"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
       "pathOrRef": "agents/workshop/bundle-skills/ponytail",
       "resolution": "archive",
       "sourceRefs": [
         {
           "path": "agents/workshop/agent.yaml",
           "field": "resources.skills.ponytail"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/queue-handoff",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.queue-handoff"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/refocusing",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.refocusing"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/retiring-and-inheriting-a-seat",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.retiring-and-inheriting-a-seat"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/seat-continuity-and-handover",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.seat-continuity-and-handover"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/session-compaction-and-restore",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.session-compaction-and-restore"
         }
       ]
     },
@@ -480,216 +278,12 @@
     {
       "seat": "dev.build",
       "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/agent-operated-software",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.agent-operated-software"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/agent-operated-workflows",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.agent-operated-workflows"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/applying-a-permission-policy",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.applying-a-permission-policy"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/claude-compaction-restore",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.claude-compaction-restore"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/delegating-work",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.delegating-work"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/forming-an-openrig-mental-model",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.forming-an-openrig-mental-model"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/loading-addressable-markdown",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.loading-addressable-markdown"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/messaging-the-human",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.messaging-the-human"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/mission-slice-sop",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.mission-slice-sop"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/openrig-operating-model",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.openrig-operating-model"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/openrig-user",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.openrig-user"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/orienting-to-an-inherited-seat",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.orienting-to-an-inherited-seat"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
       "pathOrRef": "agents/workshop/bundle-skills/ponytail",
       "resolution": "archive",
       "sourceRefs": [
         {
           "path": "agents/workshop/agent.yaml",
           "field": "resources.skills.ponytail"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/queue-handoff",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.queue-handoff"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/refocusing",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.refocusing"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/retiring-and-inheriting-a-seat",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.retiring-and-inheriting-a-seat"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/seat-continuity-and-handover",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.seat-continuity-and-handover"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/session-compaction-and-restore",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.session-compaction-and-restore"
         }
       ]
     },
@@ -760,216 +354,12 @@
     {
       "seat": "dev.qa",
       "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/agent-operated-software",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.agent-operated-software"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/agent-operated-workflows",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.agent-operated-workflows"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/applying-a-permission-policy",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.applying-a-permission-policy"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/claude-compaction-restore",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.claude-compaction-restore"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/delegating-work",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.delegating-work"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/forming-an-openrig-mental-model",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.forming-an-openrig-mental-model"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/loading-addressable-markdown",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.loading-addressable-markdown"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/messaging-the-human",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.messaging-the-human"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/mission-slice-sop",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.mission-slice-sop"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/openrig-operating-model",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.openrig-operating-model"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/openrig-user",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.openrig-user"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/orienting-to-an-inherited-seat",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.orienting-to-an-inherited-seat"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
       "pathOrRef": "agents/workshop/bundle-skills/ponytail",
       "resolution": "archive",
       "sourceRefs": [
         {
           "path": "agents/workshop/agent.yaml",
           "field": "resources.skills.ponytail"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/queue-handoff",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.queue-handoff"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/refocusing",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.refocusing"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/retiring-and-inheriting-a-seat",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.retiring-and-inheriting-a-seat"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/seat-continuity-and-handover",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.seat-continuity-and-handover"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/session-compaction-and-restore",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.session-compaction-and-restore"
         }
       ]
     },
@@ -1027,216 +417,12 @@
     {
       "seat": "review.r1",
       "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/agent-operated-software",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.agent-operated-software"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/agent-operated-workflows",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.agent-operated-workflows"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/applying-a-permission-policy",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.applying-a-permission-policy"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/claude-compaction-restore",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.claude-compaction-restore"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/delegating-work",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.delegating-work"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/forming-an-openrig-mental-model",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.forming-an-openrig-mental-model"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/loading-addressable-markdown",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.loading-addressable-markdown"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/messaging-the-human",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.messaging-the-human"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/mission-slice-sop",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.mission-slice-sop"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/openrig-operating-model",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.openrig-operating-model"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/openrig-user",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.openrig-user"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/orienting-to-an-inherited-seat",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.orienting-to-an-inherited-seat"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
       "pathOrRef": "agents/workshop/bundle-skills/ponytail",
       "resolution": "archive",
       "sourceRefs": [
         {
           "path": "agents/workshop/agent.yaml",
           "field": "resources.skills.ponytail"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/queue-handoff",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.queue-handoff"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/refocusing",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.refocusing"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/retiring-and-inheriting-a-seat",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.retiring-and-inheriting-a-seat"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/seat-continuity-and-handover",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.seat-continuity-and-handover"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/session-compaction-and-restore",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.session-compaction-and-restore"
         }
       ]
     },
@@ -1307,216 +493,12 @@
     {
       "seat": "review.r2",
       "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/agent-operated-software",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.agent-operated-software"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/agent-operated-workflows",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.agent-operated-workflows"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/applying-a-permission-policy",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.applying-a-permission-policy"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/claude-compaction-restore",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.claude-compaction-restore"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/delegating-work",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.delegating-work"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/forming-an-openrig-mental-model",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.forming-an-openrig-mental-model"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/loading-addressable-markdown",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.loading-addressable-markdown"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/messaging-the-human",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.messaging-the-human"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/mission-slice-sop",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.mission-slice-sop"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/openrig-operating-model",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.openrig-operating-model"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/openrig-user",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.openrig-user"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/orienting-to-an-inherited-seat",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.orienting-to-an-inherited-seat"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
       "pathOrRef": "agents/workshop/bundle-skills/ponytail",
       "resolution": "archive",
       "sourceRefs": [
         {
           "path": "agents/workshop/agent.yaml",
           "field": "resources.skills.ponytail"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/queue-handoff",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.queue-handoff"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/refocusing",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.refocusing"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/retiring-and-inheriting-a-seat",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.retiring-and-inheriting-a-seat"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/seat-continuity-and-handover",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.seat-continuity-and-handover"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "pathOrRef": "agents/workshop/skills/session-compaction-and-restore",
-      "resolution": "archive",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.session-compaction-and-restore"
         }
       ]
     },
@@ -1575,6 +557,19 @@
   "alsoRuns": [
     {
       "seat": "orch.lead",
+      "kind": "plugins",
+      "pathOrRef": "openrig-home:plugins/openrig-core",
+      "resolution": "host_at_launch",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.plugins.openrig-core"
+        }
+      ],
+      "trigger": "if selected runtime supports and loads this resource"
+    },
+    {
+      "seat": "orch.lead",
       "kind": "startup_startup_proof",
       "pathOrRef": "authenticated",
       "resolution": "archive",
@@ -1585,6 +580,19 @@
           "field": "startup"
         }
       ]
+    },
+    {
+      "seat": "dev.build",
+      "kind": "plugins",
+      "pathOrRef": "openrig-home:plugins/openrig-core",
+      "resolution": "host_at_launch",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.plugins.openrig-core"
+        }
+      ],
+      "trigger": "if selected runtime supports and loads this resource"
     },
     {
       "seat": "dev.build",
@@ -1614,6 +622,19 @@
     },
     {
       "seat": "dev.qa",
+      "kind": "plugins",
+      "pathOrRef": "openrig-home:plugins/openrig-core",
+      "resolution": "host_at_launch",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.plugins.openrig-core"
+        }
+      ],
+      "trigger": "if selected runtime supports and loads this resource"
+    },
+    {
+      "seat": "dev.qa",
       "kind": "runtimeResources",
       "pathOrRef": "agents/workshop/runtime/claude-activity-hooks.json",
       "resolution": "archive",
@@ -1640,6 +661,19 @@
     },
     {
       "seat": "review.r1",
+      "kind": "plugins",
+      "pathOrRef": "openrig-home:plugins/openrig-core",
+      "resolution": "host_at_launch",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.plugins.openrig-core"
+        }
+      ],
+      "trigger": "if selected runtime supports and loads this resource"
+    },
+    {
+      "seat": "review.r1",
       "kind": "runtimeResources",
       "pathOrRef": "agents/workshop/runtime/claude-activity-hooks.json",
       "resolution": "archive",
@@ -1663,6 +697,19 @@
           "field": "startup"
         }
       ]
+    },
+    {
+      "seat": "review.r2",
+      "kind": "plugins",
+      "pathOrRef": "openrig-home:plugins/openrig-core",
+      "resolution": "host_at_launch",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.plugins.openrig-core"
+        }
+      ],
+      "trigger": "if selected runtime supports and loads this resource"
     },
     {
       "seat": "review.r2",
@@ -1698,186 +745,6 @@
       "seat": "orch.lead",
       "kind": "skills",
       "destinationBase": "seat_cwd",
-      "path": ".agents/skills/agent-operated-software",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.agent-operated-software"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".agents/skills/agent-operated-workflows",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.agent-operated-workflows"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".agents/skills/applying-a-permission-policy",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.applying-a-permission-policy"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".agents/skills/claude-compaction-restore",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.claude-compaction-restore"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".agents/skills/delegating-work",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.delegating-work"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".agents/skills/forming-an-openrig-mental-model",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.forming-an-openrig-mental-model"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".agents/skills/loading-addressable-markdown",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.loading-addressable-markdown"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".agents/skills/messaging-the-human",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.messaging-the-human"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".agents/skills/mission-slice-sop",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.mission-slice-sop"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".agents/skills/openrig-operating-model",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.openrig-operating-model"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".agents/skills/openrig-user",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.openrig-user"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".agents/skills/orienting-to-an-inherited-seat",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.orienting-to-an-inherited-seat"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
       "path": ".agents/skills/ponytail",
       "operation": "project",
       "phase": "before_launch",
@@ -1893,81 +760,6 @@
       "seat": "orch.lead",
       "kind": "skills",
       "destinationBase": "seat_cwd",
-      "path": ".agents/skills/queue-handoff",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.queue-handoff"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".agents/skills/refocusing",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.refocusing"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".agents/skills/retiring-and-inheriting-a-seat",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.retiring-and-inheriting-a-seat"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".agents/skills/seat-continuity-and-handover",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.seat-continuity-and-handover"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".agents/skills/session-compaction-and-restore",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.session-compaction-and-restore"
-        }
-      ]
-    },
-    {
-      "seat": "orch.lead",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
       "path": ".agents/skills/using-the-tui-together",
       "operation": "project",
       "phase": "before_launch",
@@ -1976,6 +768,21 @@
         {
           "path": "agents/workshop/agent.yaml",
           "field": "resources.skills.using-the-tui-together"
+        }
+      ]
+    },
+    {
+      "seat": "orch.lead",
+      "kind": "plugins",
+      "destinationBase": "seat_cwd",
+      "path": ".codex/plugins/openrig-core",
+      "operation": "project",
+      "phase": "before_launch",
+      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.plugins.openrig-core"
         }
       ]
     },
@@ -1998,186 +805,6 @@
       "seat": "dev.build",
       "kind": "skills",
       "destinationBase": "seat_cwd",
-      "path": ".claude/skills/agent-operated-software",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.agent-operated-software"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/agent-operated-workflows",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.agent-operated-workflows"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/applying-a-permission-policy",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.applying-a-permission-policy"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/claude-compaction-restore",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.claude-compaction-restore"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/delegating-work",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.delegating-work"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/forming-an-openrig-mental-model",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.forming-an-openrig-mental-model"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/loading-addressable-markdown",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.loading-addressable-markdown"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/messaging-the-human",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.messaging-the-human"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/mission-slice-sop",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.mission-slice-sop"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/openrig-operating-model",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.openrig-operating-model"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/openrig-user",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.openrig-user"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/orienting-to-an-inherited-seat",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.orienting-to-an-inherited-seat"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
       "path": ".claude/skills/ponytail",
       "operation": "project",
       "phase": "before_launch",
@@ -2193,81 +820,6 @@
       "seat": "dev.build",
       "kind": "skills",
       "destinationBase": "seat_cwd",
-      "path": ".claude/skills/queue-handoff",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.queue-handoff"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/refocusing",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.refocusing"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/retiring-and-inheriting-a-seat",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.retiring-and-inheriting-a-seat"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/seat-continuity-and-handover",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.seat-continuity-and-handover"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/session-compaction-and-restore",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.session-compaction-and-restore"
-        }
-      ]
-    },
-    {
-      "seat": "dev.build",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
       "path": ".claude/skills/using-the-tui-together",
       "operation": "project",
       "phase": "before_launch",
@@ -2276,6 +828,21 @@
         {
           "path": "agents/workshop/agent.yaml",
           "field": "resources.skills.using-the-tui-together"
+        }
+      ]
+    },
+    {
+      "seat": "dev.build",
+      "kind": "plugins",
+      "destinationBase": "seat_cwd",
+      "path": ".claude/plugins/openrig-core",
+      "operation": "project",
+      "phase": "before_launch",
+      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.plugins.openrig-core"
         }
       ]
     },
@@ -2313,186 +880,6 @@
       "seat": "dev.qa",
       "kind": "skills",
       "destinationBase": "seat_cwd",
-      "path": ".claude/skills/agent-operated-software",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.agent-operated-software"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/agent-operated-workflows",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.agent-operated-workflows"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/applying-a-permission-policy",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.applying-a-permission-policy"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/claude-compaction-restore",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.claude-compaction-restore"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/delegating-work",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.delegating-work"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/forming-an-openrig-mental-model",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.forming-an-openrig-mental-model"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/loading-addressable-markdown",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.loading-addressable-markdown"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/messaging-the-human",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.messaging-the-human"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/mission-slice-sop",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.mission-slice-sop"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/openrig-operating-model",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.openrig-operating-model"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/openrig-user",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.openrig-user"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/orienting-to-an-inherited-seat",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.orienting-to-an-inherited-seat"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
       "path": ".claude/skills/ponytail",
       "operation": "project",
       "phase": "before_launch",
@@ -2508,81 +895,6 @@
       "seat": "dev.qa",
       "kind": "skills",
       "destinationBase": "seat_cwd",
-      "path": ".claude/skills/queue-handoff",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.queue-handoff"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/refocusing",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.refocusing"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/retiring-and-inheriting-a-seat",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.retiring-and-inheriting-a-seat"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/seat-continuity-and-handover",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.seat-continuity-and-handover"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/session-compaction-and-restore",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.session-compaction-and-restore"
-        }
-      ]
-    },
-    {
-      "seat": "dev.qa",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
       "path": ".claude/skills/using-the-tui-together",
       "operation": "project",
       "phase": "before_launch",
@@ -2591,6 +903,21 @@
         {
           "path": "agents/workshop/agent.yaml",
           "field": "resources.skills.using-the-tui-together"
+        }
+      ]
+    },
+    {
+      "seat": "dev.qa",
+      "kind": "plugins",
+      "destinationBase": "seat_cwd",
+      "path": ".claude/plugins/openrig-core",
+      "operation": "project",
+      "phase": "before_launch",
+      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.plugins.openrig-core"
         }
       ]
     },
@@ -2628,186 +955,6 @@
       "seat": "review.r1",
       "kind": "skills",
       "destinationBase": "seat_cwd",
-      "path": ".claude/skills/agent-operated-software",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.agent-operated-software"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/agent-operated-workflows",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.agent-operated-workflows"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/applying-a-permission-policy",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.applying-a-permission-policy"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/claude-compaction-restore",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.claude-compaction-restore"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/delegating-work",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.delegating-work"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/forming-an-openrig-mental-model",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.forming-an-openrig-mental-model"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/loading-addressable-markdown",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.loading-addressable-markdown"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/messaging-the-human",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.messaging-the-human"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/mission-slice-sop",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.mission-slice-sop"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/openrig-operating-model",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.openrig-operating-model"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/openrig-user",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.openrig-user"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/orienting-to-an-inherited-seat",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.orienting-to-an-inherited-seat"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
       "path": ".claude/skills/ponytail",
       "operation": "project",
       "phase": "before_launch",
@@ -2823,81 +970,6 @@
       "seat": "review.r1",
       "kind": "skills",
       "destinationBase": "seat_cwd",
-      "path": ".claude/skills/queue-handoff",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.queue-handoff"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/refocusing",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.refocusing"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/retiring-and-inheriting-a-seat",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.retiring-and-inheriting-a-seat"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/seat-continuity-and-handover",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.seat-continuity-and-handover"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".claude/skills/session-compaction-and-restore",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.session-compaction-and-restore"
-        }
-      ]
-    },
-    {
-      "seat": "review.r1",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
       "path": ".claude/skills/using-the-tui-together",
       "operation": "project",
       "phase": "before_launch",
@@ -2906,6 +978,21 @@
         {
           "path": "agents/workshop/agent.yaml",
           "field": "resources.skills.using-the-tui-together"
+        }
+      ]
+    },
+    {
+      "seat": "review.r1",
+      "kind": "plugins",
+      "destinationBase": "seat_cwd",
+      "path": ".claude/plugins/openrig-core",
+      "operation": "project",
+      "phase": "before_launch",
+      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.plugins.openrig-core"
         }
       ]
     },
@@ -2943,186 +1030,6 @@
       "seat": "review.r2",
       "kind": "skills",
       "destinationBase": "seat_cwd",
-      "path": ".agents/skills/agent-operated-software",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.agent-operated-software"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".agents/skills/agent-operated-workflows",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.agent-operated-workflows"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".agents/skills/applying-a-permission-policy",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.applying-a-permission-policy"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".agents/skills/claude-compaction-restore",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.claude-compaction-restore"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".agents/skills/delegating-work",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.delegating-work"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".agents/skills/forming-an-openrig-mental-model",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.forming-an-openrig-mental-model"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".agents/skills/loading-addressable-markdown",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.loading-addressable-markdown"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".agents/skills/messaging-the-human",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.messaging-the-human"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".agents/skills/mission-slice-sop",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.mission-slice-sop"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".agents/skills/openrig-operating-model",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.openrig-operating-model"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".agents/skills/openrig-user",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.openrig-user"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".agents/skills/orienting-to-an-inherited-seat",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.orienting-to-an-inherited-seat"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
       "path": ".agents/skills/ponytail",
       "operation": "project",
       "phase": "before_launch",
@@ -3138,81 +1045,6 @@
       "seat": "review.r2",
       "kind": "skills",
       "destinationBase": "seat_cwd",
-      "path": ".agents/skills/queue-handoff",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.queue-handoff"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".agents/skills/refocusing",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.refocusing"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".agents/skills/retiring-and-inheriting-a-seat",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.retiring-and-inheriting-a-seat"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".agents/skills/seat-continuity-and-handover",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.seat-continuity-and-handover"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
-      "path": ".agents/skills/session-compaction-and-restore",
-      "operation": "project",
-      "phase": "before_launch",
-      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
-      "sourceRefs": [
-        {
-          "path": "agents/workshop/agent.yaml",
-          "field": "resources.skills.session-compaction-and-restore"
-        }
-      ]
-    },
-    {
-      "seat": "review.r2",
-      "kind": "skills",
-      "destinationBase": "seat_cwd",
       "path": ".agents/skills/using-the-tui-together",
       "operation": "project",
       "phase": "before_launch",
@@ -3221,6 +1053,21 @@
         {
           "path": "agents/workshop/agent.yaml",
           "field": "resources.skills.using-the-tui-together"
+        }
+      ]
+    },
+    {
+      "seat": "review.r2",
+      "kind": "plugins",
+      "destinationBase": "seat_cwd",
+      "path": ".codex/plugins/openrig-core",
+      "operation": "project",
+      "phase": "before_launch",
+      "condition": "Subject to configured destinations, runtime support and existing-file conflicts at installation or launch.",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.plugins.openrig-core"
         }
       ]
     },
@@ -3263,9 +1110,6 @@
         },
         {
           "path": "agents/workshop/pi-skills.lock.json"
-        },
-        {
-          "path": "agents/workshop/skills/openrig-user/SKILL.md"
         },
         {
           "path": "bundle.yaml"
@@ -3479,7 +1323,7 @@
     {
       "kind": "version",
       "name": "OpenRig daemon",
-      "versionConstraint": ">=0.6.6",
+      "versionConstraint": ">=0.8.2",
       "status": "not_checked",
       "sourceRefs": [
         {
@@ -3491,7 +1335,7 @@
     {
       "kind": "version",
       "name": "OpenRig CLI",
-      "versionConstraint": ">=0.6.6",
+      "versionConstraint": ">=0.8.2",
       "status": "not_checked",
       "sourceRefs": [
         {
@@ -3502,6 +1346,61 @@
     }
   ],
   "unknownBeforeLaunch": [
+    {
+      "seat": "orch.lead",
+      "subject": "openrig-home:plugins/openrig-core",
+      "reason": "Resolved on the installing host at launch; contents were not read.",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.plugins.openrig-core"
+        }
+      ]
+    },
+    {
+      "seat": "dev.build",
+      "subject": "openrig-home:plugins/openrig-core",
+      "reason": "Resolved on the installing host at launch; contents were not read.",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.plugins.openrig-core"
+        }
+      ]
+    },
+    {
+      "seat": "dev.qa",
+      "subject": "openrig-home:plugins/openrig-core",
+      "reason": "Resolved on the installing host at launch; contents were not read.",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.plugins.openrig-core"
+        }
+      ]
+    },
+    {
+      "seat": "review.r1",
+      "subject": "openrig-home:plugins/openrig-core",
+      "reason": "Resolved on the installing host at launch; contents were not read.",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.plugins.openrig-core"
+        }
+      ]
+    },
+    {
+      "seat": "review.r2",
+      "subject": "openrig-home:plugins/openrig-core",
+      "reason": "Resolved on the installing host at launch; contents were not read.",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.plugins.openrig-core"
+        }
+      ]
+    },
     {
       "subject": "host and native settings",
       "reason": "Effective permissions, login, model availability, runtime versions, host catalogs/plugins and configured paths are not checked before launch.",

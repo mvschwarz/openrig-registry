@@ -5,14 +5,14 @@
     "source": {
       "repository": "https://github.com/mvschwarz/openrig-world",
       "folder": "rigs/workshop",
-      "requestedRef": "f4579db3ab7e2788bb0fcf0b15f6ba0c6ce4f497",
-      "resolvedCommit": "f4579db3ab7e2788bb0fcf0b15f6ba0c6ce4f497",
-      "canonicalUrl": "https://github.com/mvschwarz/openrig-world/tree/f4579db3ab7e2788bb0fcf0b15f6ba0c6ce4f497/rigs/workshop"
+      "requestedRef": "e834346c328db9ed5418ae12250aadbce659b526",
+      "resolvedCommit": "e834346c328db9ed5418ae12250aadbce659b526",
+      "canonicalUrl": "https://github.com/mvschwarz/openrig-world/tree/e834346c328db9ed5418ae12250aadbce659b526/rigs/workshop"
     },
     "configurationId": "dev.build=pi,dev.qa=pi,dev.review=pi,orch.lead=pi",
     "packageDigest": {
       "algorithm": "sha256",
-      "value": "886a03b66c6347c162c5696fed3b945cfa1937d3f6aa1fc7923a1554c4c5807e",
+      "value": "6a8b15c9670037535fd7319b9016a6556612cbc0b1e37781b66facdd37bc0ad5",
       "coverage": "openrig.package-digest/v1"
     },
     "assembler": {
@@ -22,19 +22,19 @@
       "openrigVersion": "0.6.6"
     },
     "compatibility": {
-      "minDaemonVersion": "0.6.6",
-      "minCliVersion": "0.6.6"
+      "minDaemonVersion": "0.8.2",
+      "minCliVersion": "0.8.2"
     },
     "statedProvenance": {
       "source": {
         "repository": "https://github.com/mvschwarz/openrig-world",
         "folder": "rigs/workshop",
-        "requestedRef": "f4579db3ab7e2788bb0fcf0b15f6ba0c6ce4f497",
-        "resolvedCommit": "f4579db3ab7e2788bb0fcf0b15f6ba0c6ce4f497",
-        "canonicalUrl": "https://github.com/mvschwarz/openrig-world/tree/f4579db3ab7e2788bb0fcf0b15f6ba0c6ce4f497/rigs/workshop"
+        "requestedRef": "e834346c328db9ed5418ae12250aadbce659b526",
+        "resolvedCommit": "e834346c328db9ed5418ae12250aadbce659b526",
+        "canonicalUrl": "https://github.com/mvschwarz/openrig-world/tree/e834346c328db9ed5418ae12250aadbce659b526/rigs/workshop"
       },
-      "created_at": "2026-11-09T22:59:13.697Z",
-      "source_host": "54e0c5d43059",
+      "created_at": "2026-12-23T21:42:15.186Z",
+      "source_host": "workshop-regen",
       "daemon_version": "0.6.6",
       "cli_version": "0.6.6"
     },
@@ -216,6 +216,18 @@
     {
       "seat": "orch.lead",
       "kind": "skills",
+      "pathOrRef": "agents/workshop/skills/digests",
+      "resolution": "archive",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.skills.digests"
+        }
+      ]
+    },
+    {
+      "seat": "orch.lead",
+      "kind": "skills",
       "pathOrRef": "agents/workshop/skills/forming-an-openrig-mental-model",
       "resolution": "archive",
       "sourceRefs": [
@@ -354,6 +366,18 @@
         {
           "path": "agents/workshop/agent.yaml",
           "field": "resources.skills.retiring-and-inheriting-a-seat"
+        }
+      ]
+    },
+    {
+      "seat": "orch.lead",
+      "kind": "skills",
+      "pathOrRef": "agents/workshop/skills/running-a-service",
+      "resolution": "archive",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.skills.running-a-service"
         }
       ]
     },
@@ -520,6 +544,18 @@
     {
       "seat": "dev.build",
       "kind": "skills",
+      "pathOrRef": "agents/workshop/skills/digests",
+      "resolution": "archive",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.skills.digests"
+        }
+      ]
+    },
+    {
+      "seat": "dev.build",
+      "kind": "skills",
       "pathOrRef": "agents/workshop/skills/forming-an-openrig-mental-model",
       "resolution": "archive",
       "sourceRefs": [
@@ -658,6 +694,18 @@
         {
           "path": "agents/workshop/agent.yaml",
           "field": "resources.skills.retiring-and-inheriting-a-seat"
+        }
+      ]
+    },
+    {
+      "seat": "dev.build",
+      "kind": "skills",
+      "pathOrRef": "agents/workshop/skills/running-a-service",
+      "resolution": "archive",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.skills.running-a-service"
         }
       ]
     },
@@ -811,6 +859,18 @@
     {
       "seat": "dev.review",
       "kind": "skills",
+      "pathOrRef": "agents/workshop/skills/digests",
+      "resolution": "archive",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.skills.digests"
+        }
+      ]
+    },
+    {
+      "seat": "dev.review",
+      "kind": "skills",
       "pathOrRef": "agents/workshop/skills/forming-an-openrig-mental-model",
       "resolution": "archive",
       "sourceRefs": [
@@ -949,6 +1009,18 @@
         {
           "path": "agents/workshop/agent.yaml",
           "field": "resources.skills.retiring-and-inheriting-a-seat"
+        }
+      ]
+    },
+    {
+      "seat": "dev.review",
+      "kind": "skills",
+      "pathOrRef": "agents/workshop/skills/running-a-service",
+      "resolution": "archive",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.skills.running-a-service"
         }
       ]
     },
@@ -1102,6 +1174,18 @@
     {
       "seat": "dev.qa",
       "kind": "skills",
+      "pathOrRef": "agents/workshop/skills/digests",
+      "resolution": "archive",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.skills.digests"
+        }
+      ]
+    },
+    {
+      "seat": "dev.qa",
+      "kind": "skills",
       "pathOrRef": "agents/workshop/skills/forming-an-openrig-mental-model",
       "resolution": "archive",
       "sourceRefs": [
@@ -1240,6 +1324,18 @@
         {
           "path": "agents/workshop/agent.yaml",
           "field": "resources.skills.retiring-and-inheriting-a-seat"
+        }
+      ]
+    },
+    {
+      "seat": "dev.qa",
+      "kind": "skills",
+      "pathOrRef": "agents/workshop/skills/running-a-service",
+      "resolution": "archive",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.skills.running-a-service"
         }
       ]
     },
@@ -1601,7 +1697,7 @@
     {
       "kind": "version",
       "name": "OpenRig daemon",
-      "versionConstraint": ">=0.6.6",
+      "versionConstraint": ">=0.8.2",
       "status": "not_checked",
       "sourceRefs": [
         {
@@ -1613,7 +1709,7 @@
     {
       "kind": "version",
       "name": "OpenRig CLI",
-      "versionConstraint": ">=0.6.6",
+      "versionConstraint": ">=0.8.2",
       "status": "not_checked",
       "sourceRefs": [
         {
@@ -1681,6 +1777,17 @@
     },
     {
       "seat": "orch.lead",
+      "subject": "digests",
+      "reason": "Projection destination depends on the installed runtime adapter.",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.skills.digests"
+        }
+      ]
+    },
+    {
+      "seat": "orch.lead",
       "subject": "forming-an-openrig-mental-model",
       "reason": "Projection destination depends on the installed runtime adapter.",
       "sourceRefs": [
@@ -1808,6 +1915,17 @@
         {
           "path": "agents/workshop/agent.yaml",
           "field": "resources.skills.retiring-and-inheriting-a-seat"
+        }
+      ]
+    },
+    {
+      "seat": "orch.lead",
+      "subject": "running-a-service",
+      "reason": "Projection destination depends on the installed runtime adapter.",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.skills.running-a-service"
         }
       ]
     },
@@ -1912,6 +2030,17 @@
     },
     {
       "seat": "dev.build",
+      "subject": "digests",
+      "reason": "Projection destination depends on the installed runtime adapter.",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.skills.digests"
+        }
+      ]
+    },
+    {
+      "seat": "dev.build",
       "subject": "forming-an-openrig-mental-model",
       "reason": "Projection destination depends on the installed runtime adapter.",
       "sourceRefs": [
@@ -2039,6 +2168,17 @@
         {
           "path": "agents/workshop/agent.yaml",
           "field": "resources.skills.retiring-and-inheriting-a-seat"
+        }
+      ]
+    },
+    {
+      "seat": "dev.build",
+      "subject": "running-a-service",
+      "reason": "Projection destination depends on the installed runtime adapter.",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.skills.running-a-service"
         }
       ]
     },
@@ -2143,6 +2283,17 @@
     },
     {
       "seat": "dev.review",
+      "subject": "digests",
+      "reason": "Projection destination depends on the installed runtime adapter.",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.skills.digests"
+        }
+      ]
+    },
+    {
+      "seat": "dev.review",
       "subject": "forming-an-openrig-mental-model",
       "reason": "Projection destination depends on the installed runtime adapter.",
       "sourceRefs": [
@@ -2270,6 +2421,17 @@
         {
           "path": "agents/workshop/agent.yaml",
           "field": "resources.skills.retiring-and-inheriting-a-seat"
+        }
+      ]
+    },
+    {
+      "seat": "dev.review",
+      "subject": "running-a-service",
+      "reason": "Projection destination depends on the installed runtime adapter.",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.skills.running-a-service"
         }
       ]
     },
@@ -2374,6 +2536,17 @@
     },
     {
       "seat": "dev.qa",
+      "subject": "digests",
+      "reason": "Projection destination depends on the installed runtime adapter.",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.skills.digests"
+        }
+      ]
+    },
+    {
+      "seat": "dev.qa",
       "subject": "forming-an-openrig-mental-model",
       "reason": "Projection destination depends on the installed runtime adapter.",
       "sourceRefs": [
@@ -2501,6 +2674,17 @@
         {
           "path": "agents/workshop/agent.yaml",
           "field": "resources.skills.retiring-and-inheriting-a-seat"
+        }
+      ]
+    },
+    {
+      "seat": "dev.qa",
+      "subject": "running-a-service",
+      "reason": "Projection destination depends on the installed runtime adapter.",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.skills.running-a-service"
         }
       ]
     },
