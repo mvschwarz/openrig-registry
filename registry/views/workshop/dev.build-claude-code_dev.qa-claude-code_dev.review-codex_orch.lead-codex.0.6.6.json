@@ -5,14 +5,14 @@
     "source": {
       "repository": "https://github.com/mvschwarz/openrig-world",
       "folder": "rigs/workshop",
-      "requestedRef": "9c41f62a12cab0f4c9fe8562e6d9255e7d2bce10",
-      "resolvedCommit": "9c41f62a12cab0f4c9fe8562e6d9255e7d2bce10",
-      "canonicalUrl": "https://github.com/mvschwarz/openrig-world/tree/9c41f62a12cab0f4c9fe8562e6d9255e7d2bce10/rigs/workshop"
+      "requestedRef": "1b875e03e349b522b588b4fccb1a74276583c55a",
+      "resolvedCommit": "1b875e03e349b522b588b4fccb1a74276583c55a",
+      "canonicalUrl": "https://github.com/mvschwarz/openrig-world/tree/1b875e03e349b522b588b4fccb1a74276583c55a/rigs/workshop"
     },
     "configurationId": "dev.build=claude-code,dev.qa=claude-code,dev.review=codex,orch.lead=codex",
     "packageDigest": {
       "algorithm": "sha256",
-      "value": "29dcc98e70cd93fef24b2cb59789737182bd21d7cfb88814fddc65857e83b1bf",
+      "value": "d29726b61367ee6f78dbc002acdef271fd80e45a9f0e885b534fcf71a0068bdf",
       "coverage": "openrig.package-digest/v1"
     },
     "assembler": {
@@ -29,11 +29,11 @@
       "source": {
         "repository": "https://github.com/mvschwarz/openrig-world",
         "folder": "rigs/workshop",
-        "requestedRef": "9c41f62a12cab0f4c9fe8562e6d9255e7d2bce10",
-        "resolvedCommit": "9c41f62a12cab0f4c9fe8562e6d9255e7d2bce10",
-        "canonicalUrl": "https://github.com/mvschwarz/openrig-world/tree/9c41f62a12cab0f4c9fe8562e6d9255e7d2bce10/rigs/workshop"
+        "requestedRef": "1b875e03e349b522b588b4fccb1a74276583c55a",
+        "resolvedCommit": "1b875e03e349b522b588b4fccb1a74276583c55a",
+        "canonicalUrl": "https://github.com/mvschwarz/openrig-world/tree/1b875e03e349b522b588b4fccb1a74276583c55a/rigs/workshop"
       },
-      "created_at": "2026-12-24T08:41:53.698Z",
+      "created_at": "2026-12-29T12:24:59.522Z",
       "source_host": "workshop-regen",
       "daemon_version": "0.6.6",
       "cli_version": "0.6.6"
@@ -833,6 +833,14 @@
   ],
   "outsideAddresses": [
     {
+      "domain": "127.0.0.1",
+      "sourceRefs": [
+        {
+          "path": "README.md"
+        }
+      ]
+    },
+    {
       "domain": "agentskills.io",
       "sourceRefs": [
         {
@@ -856,6 +864,9 @@
         },
         {
           "path": "agents/workshop/pi-skills.lock.json"
+        },
+        {
+          "path": "agents/workshop/skills/queue-handoff/SKILL.md"
         },
         {
           "path": "bundle.yaml"
