@@ -5,14 +5,14 @@
     "source": {
       "repository": "https://github.com/mvschwarz/openrig-world",
       "folder": "rigs/workshop",
-      "requestedRef": "9c41f62a12cab0f4c9fe8562e6d9255e7d2bce10",
-      "resolvedCommit": "9c41f62a12cab0f4c9fe8562e6d9255e7d2bce10",
-      "canonicalUrl": "https://github.com/mvschwarz/openrig-world/tree/9c41f62a12cab0f4c9fe8562e6d9255e7d2bce10/rigs/workshop"
+      "requestedRef": "98106015c151a527dfb4622eb0184fc9eff1f078",
+      "resolvedCommit": "98106015c151a527dfb4622eb0184fc9eff1f078",
+      "canonicalUrl": "https://github.com/mvschwarz/openrig-world/tree/98106015c151a527dfb4622eb0184fc9eff1f078/rigs/workshop"
     },
     "configurationId": "dev.build=pi,dev.qa=pi,dev.review=pi,orch.lead=pi",
     "packageDigest": {
       "algorithm": "sha256",
-      "value": "e981e05b0eed348a5a716174b1447128b269bcd62e4e2fa19dbb5c3eab25dd94",
+      "value": "83821fc34ee3838df233a78af625540952020df2a0862cd94e102ab501db1567",
       "coverage": "openrig.package-digest/v1"
     },
     "assembler": {
@@ -29,11 +29,11 @@
       "source": {
         "repository": "https://github.com/mvschwarz/openrig-world",
         "folder": "rigs/workshop",
-        "requestedRef": "9c41f62a12cab0f4c9fe8562e6d9255e7d2bce10",
-        "resolvedCommit": "9c41f62a12cab0f4c9fe8562e6d9255e7d2bce10",
-        "canonicalUrl": "https://github.com/mvschwarz/openrig-world/tree/9c41f62a12cab0f4c9fe8562e6d9255e7d2bce10/rigs/workshop"
+        "requestedRef": "98106015c151a527dfb4622eb0184fc9eff1f078",
+        "resolvedCommit": "98106015c151a527dfb4622eb0184fc9eff1f078",
+        "canonicalUrl": "https://github.com/mvschwarz/openrig-world/tree/98106015c151a527dfb4622eb0184fc9eff1f078/rigs/workshop"
       },
-      "created_at": "2026-12-24T08:42:05.211Z",
+      "created_at": "2026-12-29T05:15:23.568Z",
       "source_host": "workshop-regen",
       "daemon_version": "0.6.6",
       "cli_version": "0.6.6"
@@ -186,6 +186,18 @@
         {
           "path": "agents/workshop/agent.yaml",
           "field": "resources.skills.applying-a-permission-policy"
+        }
+      ]
+    },
+    {
+      "seat": "orch.lead",
+      "kind": "skills",
+      "pathOrRef": "agents/workshop/skills/decisions",
+      "resolution": "archive",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.skills.decisions"
         }
       ]
     },
@@ -520,6 +532,18 @@
     {
       "seat": "dev.build",
       "kind": "skills",
+      "pathOrRef": "agents/workshop/skills/decisions",
+      "resolution": "archive",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.skills.decisions"
+        }
+      ]
+    },
+    {
+      "seat": "dev.build",
+      "kind": "skills",
       "pathOrRef": "agents/workshop/skills/delegating-work",
       "resolution": "archive",
       "sourceRefs": [
@@ -835,6 +859,18 @@
     {
       "seat": "dev.review",
       "kind": "skills",
+      "pathOrRef": "agents/workshop/skills/decisions",
+      "resolution": "archive",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.skills.decisions"
+        }
+      ]
+    },
+    {
+      "seat": "dev.review",
+      "kind": "skills",
       "pathOrRef": "agents/workshop/skills/delegating-work",
       "resolution": "archive",
       "sourceRefs": [
@@ -1144,6 +1180,18 @@
         {
           "path": "agents/workshop/agent.yaml",
           "field": "resources.skills.applying-a-permission-policy"
+        }
+      ]
+    },
+    {
+      "seat": "dev.qa",
+      "kind": "skills",
+      "pathOrRef": "agents/workshop/skills/decisions",
+      "resolution": "archive",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.skills.decisions"
         }
       ]
     },
@@ -1485,6 +1533,14 @@
   ],
   "outsideAddresses": [
     {
+      "domain": "127.0.0.1",
+      "sourceRefs": [
+        {
+          "path": "README.md"
+        }
+      ]
+    },
+    {
       "domain": "agentskills.io",
       "sourceRefs": [
         {
@@ -1508,6 +1564,9 @@
         },
         {
           "path": "agents/workshop/pi-skills.lock.json"
+        },
+        {
+          "path": "agents/workshop/skills/queue-handoff/SKILL.md"
         },
         {
           "path": "bundle.yaml"
@@ -1755,6 +1814,17 @@
     },
     {
       "seat": "orch.lead",
+      "subject": "decisions",
+      "reason": "Projection destination depends on the installed runtime adapter.",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.skills.decisions"
+        }
+      ]
+    },
+    {
+      "seat": "orch.lead",
       "subject": "delegating-work",
       "reason": "Projection destination depends on the installed runtime adapter.",
       "sourceRefs": [
@@ -2008,6 +2078,17 @@
     },
     {
       "seat": "dev.build",
+      "subject": "decisions",
+      "reason": "Projection destination depends on the installed runtime adapter.",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.skills.decisions"
+        }
+      ]
+    },
+    {
+      "seat": "dev.build",
       "subject": "delegating-work",
       "reason": "Projection destination depends on the installed runtime adapter.",
       "sourceRefs": [
@@ -2261,6 +2342,17 @@
     },
     {
       "seat": "dev.review",
+      "subject": "decisions",
+      "reason": "Projection destination depends on the installed runtime adapter.",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.skills.decisions"
+        }
+      ]
+    },
+    {
+      "seat": "dev.review",
       "subject": "delegating-work",
       "reason": "Projection destination depends on the installed runtime adapter.",
       "sourceRefs": [
@@ -2509,6 +2601,17 @@
         {
           "path": "agents/workshop/agent.yaml",
           "field": "resources.skills.applying-a-permission-policy"
+        }
+      ]
+    },
+    {
+      "seat": "dev.qa",
+      "subject": "decisions",
+      "reason": "Projection destination depends on the installed runtime adapter.",
+      "sourceRefs": [
+        {
+          "path": "agents/workshop/agent.yaml",
+          "field": "resources.skills.decisions"
         }
       ]
     },
