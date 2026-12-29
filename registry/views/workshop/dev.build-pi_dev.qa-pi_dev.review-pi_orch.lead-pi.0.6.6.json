@@ -5,14 +5,14 @@
     "source": {
       "repository": "https://github.com/mvschwarz/openrig-world",
       "folder": "rigs/workshop",
-      "requestedRef": "98106015c151a527dfb4622eb0184fc9eff1f078",
-      "resolvedCommit": "98106015c151a527dfb4622eb0184fc9eff1f078",
-      "canonicalUrl": "https://github.com/mvschwarz/openrig-world/tree/98106015c151a527dfb4622eb0184fc9eff1f078/rigs/workshop"
+      "requestedRef": "b378a5a7c51c654b551463a423e858f5e90cd563",
+      "resolvedCommit": "b378a5a7c51c654b551463a423e858f5e90cd563",
+      "canonicalUrl": "https://github.com/mvschwarz/openrig-world/tree/b378a5a7c51c654b551463a423e858f5e90cd563/rigs/workshop"
     },
     "configurationId": "dev.build=pi,dev.qa=pi,dev.review=pi,orch.lead=pi",
     "packageDigest": {
       "algorithm": "sha256",
-      "value": "83821fc34ee3838df233a78af625540952020df2a0862cd94e102ab501db1567",
+      "value": "4d219030843dd6d2ebd6fd7109555554d3ef39c36a9fe45e51f418113207c8cf",
       "coverage": "openrig.package-digest/v1"
     },
     "assembler": {
@@ -29,11 +29,11 @@
       "source": {
         "repository": "https://github.com/mvschwarz/openrig-world",
         "folder": "rigs/workshop",
-        "requestedRef": "98106015c151a527dfb4622eb0184fc9eff1f078",
-        "resolvedCommit": "98106015c151a527dfb4622eb0184fc9eff1f078",
-        "canonicalUrl": "https://github.com/mvschwarz/openrig-world/tree/98106015c151a527dfb4622eb0184fc9eff1f078/rigs/workshop"
+        "requestedRef": "b378a5a7c51c654b551463a423e858f5e90cd563",
+        "resolvedCommit": "b378a5a7c51c654b551463a423e858f5e90cd563",
+        "canonicalUrl": "https://github.com/mvschwarz/openrig-world/tree/b378a5a7c51c654b551463a423e858f5e90cd563/rigs/workshop"
       },
-      "created_at": "2026-12-29T05:15:23.568Z",
+      "created_at": "2026-12-29T11:19:13.312Z",
       "source_host": "workshop-regen",
       "daemon_version": "0.6.6",
       "cli_version": "0.6.6"

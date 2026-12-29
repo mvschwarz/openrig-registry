@@ -7,16 +7,16 @@ summary: Optional five-seat Workshop variant with two independent reviewers,
 source:
   repository: https://github.com/mvschwarz/openrig-world
   folder: rigs/workshop-review-pair
-  resolvedCommit: 98106015c151a527dfb4622eb0184fc9eff1f078
-  requestedRef: 98106015c151a527dfb4622eb0184fc9eff1f078
-  canonicalUrl: https://github.com/mvschwarz/openrig-world/tree/98106015c151a527dfb4622eb0184fc9eff1f078/rigs/workshop-review-pair
+  resolvedCommit: b378a5a7c51c654b551463a423e858f5e90cd563
+  requestedRef: b378a5a7c51c654b551463a423e858f5e90cd563
+  canonicalUrl: https://github.com/mvschwarz/openrig-world/tree/b378a5a7c51c654b551463a423e858f5e90cd563/rigs/workshop-review-pair
 configurations:
   - id: dev.build=claude-code,dev.qa=claude-code,orch.lead=codex,review.r1=claude-code,review.r2=codex
     alias: recommended
     recommended: true
     packageDigest:
       algorithm: sha256
-      value: 9aa3623830390a07b921082ee8f6be4e945a362b07c9cdbb3827875d553ac8ae
+      value: 5129c8e8c15c2d0ed53338f7b6cca4f420a2af03bf4fd5f5adf6643cf3d0695d
       coverage: openrig.package-digest/v1
     assembler:
       openrigVersion: 0.6.7
